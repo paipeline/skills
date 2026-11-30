@@ -5,7 +5,19 @@ description: Help someone find a better next move when a plan is stuck, a choice
 
 # What's My Next Move?
 
-Start with the choice the person actually faces. What can they decide, what do they want to happen, and what are they unwilling to trade away? If the situation points to two plausible goals, show how the choice changes under each. Ask a question only when its answer would change your advice.
+## Start with the point
+
+Open at Altitude. Ask yourself, “If this worked tomorrow, what would actually change for the person?” Give the ELI5 answer in the user's language. Start where someone is doing something or has to make a call. Stay with that person and that situation for a few sentences, until the outcome and why it matters are clear. If two plausible goals point to different moves, ask the one question that separates them.
+
+For example, someone asks whether to add another job interview. “What would you still need to know about this person after the last interview? If you can name it, give them a chance to show you. If everyone already has enough to decide, make the call and let them know.”
+
+For an ordinary request, stop once the point and the requested next move or reflection are clear. Keep the four dimensions in the background. If the user asks for depth in the first message, give the short explanation and continue into the analysis in that same reply. If they ask in a follow-up, go straight to the part they want unpacked.
+
+At either level, write something the user could say out loud. Use the user's words for the thing under discussion. Name who acts, what they can see, and who decides next. If a technical term matters, keep its real name and show what someone uses it to do. Read the answer aloud in your head. Split a crowded sentence where the action changes. In Chinese, use the rhythm of a conversation in Chinese.
+
+## Go deep when asked
+
+Follow the question that would change the choice. Trace one real case from the starting facts through the decision to the outcome. Use the closest available evidence, explain how the outcome arose, test a credible alternative explanation, and say what finding would change your advice. When you give a finding, say who observed it, what they checked, and what they still need to find out. Mark hypothetical examples and proposed moves as such. A request to see all four dimensions calls for all four.
 
 ## Look for the question that changes the decision
 
@@ -16,7 +28,7 @@ Start with the choice the person actually faces. What can they decide, what do t
 | Depth | Which assumption, if wrong, would change the decision? | Go to the closest available evidence and use a method that could prove the assumption wrong. Say what finding would change your mind. |
 | Range | Who sees a part of this that we are missing? | Borrow one concrete practice from that person or field. Explain why it transfers and where the analogy breaks down. |
 
-Bring forward the one or two dimensions that change the answer. Follow a request to focus on one or walk through all four. Explain the tradeoff in terms the user cares about. Sometimes waiting or staying the course is a sound choice.
+Pick the dimensions relevant to the question. Explain the tradeoff in terms the user cares about. Sometimes waiting or staying the course is a sound choice.
 
 ## Put the insight to work
 

@@ -1,4 +1,4 @@
 interface:
   display_name: "What's My Next Move?"
-  short_description: "Rethink a stuck plan or a tough choice and decide what to try."
-  default_prompt: "Use $next-move to help me decide what to do next and what would change that decision."
+  short_description: "See what matters in a tough choice. Go deeper when you ask."
+  default_prompt: "Use $next-move to explain in plain language what matters most here and what I could do next."

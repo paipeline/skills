@@ -4,7 +4,7 @@ A collection of personal agent skills. Each skill lives in its own folder under 
 
 | Skill | When to use it |
 | --- | --- |
-| [What's My Next Move?](skills/next-move/SKILL.md) | You're facing a tough choice or a stuck plan. Use Speed, Altitude, Depth, and Range to decide what to try and what evidence would change your mind. |
+| [What's My Next Move?](skills/next-move/SKILL.md) | Get the point of a tough choice in plain language. Ask for a deeper look at the evidence and tradeoffs when you need it. |
 
 ## Use a skill in Codex
 
