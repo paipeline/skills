@@ -1,0 +1,6 @@
+interface:
+  display_name: "会后更新商务手册"
+  short_description: "按会后确认的分工更新公司 Notion 待办、工作手册和交付文档"
+  default_prompt: "用 $intgral-business-notion 核对刚结束的商务会议，更新公司 Notion 里的相关任务和交付文档。"
+policy:
+  allow_implicit_invocation: false
